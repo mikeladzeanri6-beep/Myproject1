@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ASPECTIUS | The Digital Regime</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <script>
+        const dictionary = {
+            en: { title: "DIGITAL<br><span class='hero__outline'>ESTATES</span>", nav: "START PROJECT", sL: "THE MANIFESTO", sM: "Founded in the Black Sea, Aspectius treats digital space with the permanence of stone. We do not design sites; we establish sovereign regimes.", ctaT: "INITIATE PROTOCOL" },
+            ge: { title: "ციფრული<br><span class='hero__outline'>სამფლობელო</span>", nav: "პროექტის დაწყება", sL: "მანიფესტი", sM: "დაარსებული შავ ზღვაზე, Aspectius ციფრულ სივრცეს ქვის სიმყარით უდგება. ჩვენ ვქმნით სუვერენულ რეჟიმებს.", ctaT: "პროტოკოლის დაწყება" },
+            el: { title: "ΨΗΦΙΑΚΑ<br><span class='hero__outline'>ΚΤΗΜΑΤΑ</span>", nav: "ΕΚΚΙΝΗΣΗ", sL: "ΤΟ ΜΑΝΙΦΕΣΤΟ", sM: "Ιδρυθείσα στη Μαύρη Θάλασσα, η Aspectius αντιμετωπίζει τον ψηφιακό χώρο με τη μονιμότητα της πέτρας.", ctaT: "ΕΝΑΡΞΗ" },
+            ru: { title: "ЦИФРОВЫЕ<br><span class='hero__outline'>ПОМЕСТЬЯ</span>", nav: "НАЧАТЬ ПРОЕКТ", sL: "МАНИФЕСТ", sM: "Основанная на Черном море, Aspectius относится к цифровому пространству с основательностью камня.", ctaT: "ЗАПУСК ПРОТОКОЛА" }
+        };
+        function changeLang(lang, btn) {
+            const t = dictionary[lang];
+            document.getElementById('hero-title').innerHTML = t.title;
+            document.getElementById('nav-cta-text').innerText = t.nav;
+            document.getElementById('story-label').innerText = t.sL;
+            document.getElementById('story-main').innerText = t.sM;
+            document.getElementById('cta-t').innerText = t.ctaT;
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+            if(btn) btn.classList.add('active');
+        }
+    </script>
+</head>
+<body class="lang-en">
+    <div id="scroll-progress"></div>
+    <div id="preloader">ASPECTIUS<span>.</span></div>
+    <div class="luxury-cursor" id="cursor"><span class="cursor-text">VIEW</span></div>
+    <div class="noise-overlay"></div>
+
+    <nav class="navbar">
+        <div class="navbar__logo magnetic">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+            ASPECTIUS
+        </div>
+        <div class="navbar__controls">
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="changeLang('en', this)">EN</button>
+                <button class="lang-btn" onclick="changeLang('ge', this)">GE</button>
+                <button class="lang-btn" onclick="changeLang('el', this)">GR</button>
+                <button class="lang-btn" onclick="changeLang('ru', this)">RU</button>
+            </div>
+            <div class="nav-spacer"></div>
+            <a href="mailto:hq@aspectius.com" class="nav-cta magnetic" id="nav-cta-text">START PROJECT</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero__video-wrap">
+                <video autoplay muted loop playsinline class="hero-video" id="heroVid">
+                    <source src="https://player.vimeo.com/external/494252666.sd.mp4?s=7297356230c144369a31a980757f5c71b3e8e24e&profile_id=164" type="video/mp4">
+                </video>
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title" id="hero-title">DIGITAL<br><span class="hero__outline">ESTATES</span></h1>
+            </div>
+        </section>
+
+        <section class="work-grid">
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://hips.hearstapps.com/hmg-prod/images/edc020124lauder-004-656776cf4986f.jpg" alt="Monumental 1"></div>
+            </div>
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://illustrarch.com/wp-content/uploads/2025/02/Modern-Architecture-2-1024x771.jpg" alt="Monumental 2"></div>
+            </div>
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://media.cnn.com/api/v1/images/stellar/prod/urban-glen-by-ole-scheeren-buro-os-06.jpg?c=original" alt="Monumental 3"></div>
+            </div>
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://media.admiddleeast.com/photos/6932f6581d07f8df28d9a2cc/master/w_1600%2Cc_limit/heydar.jpg" alt="Monumental 4"></div>
+            </div>
+        </section>
+
+        <section class="legacy-manifesto reveal">
+            <div class="manifesto-content">
+                <span class="label" id="story-label">THE MANIFESTO</span>
+                <h2 id="story-main">Founded in the Black Sea, Aspectius treats digital space with the permanence of stone. We do not design sites; we establish sovereign regimes.</h2>
+            </div>
+        </section>
+
+        <section class="work-grid no-top">
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://images.stockcake.com/public/6/e/8/6e8a72b0-3f11-49a9-897b-c5fe6c6d7978_large/teamwork-in-action-stockcake.jpg" alt="Monumental 5"></div>
+            </div>
+            <div class="project-card reveal" data-cursor="VIEW">
+                <div class="img-wrap"><img src="https://schaubprojects.com/wp-content/uploads/2024/04/NewTechArchitecturalDesign-scaled.jpeg" alt="Monumental 6"></div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer__top">
+                <div class="footer__cta-box">
+                    <span class="label" id="cta-t">INITIATE PROTOCOL</span>
+                    <a href="mailto:hq@aspectius.com" class="footer__big-mail magnetic">HQ@ASPECTIUS.COM</a>
+                </div>
+                <div class="footer__col">
+                    <span class="label">REGIME CHANNELS</span>
+                    <div class="footer__socials">
+                        <a href="#" class="social-link magnetic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path></svg></a>
+                        <a href="#" class="social-link magnetic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                        <a href="#" class="social-link magnetic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg></a>
+                        <a href="mailto:hq@aspectius.com" class="social-link magnetic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 ASPECTIUS REGIME</p>
+                <p>BATUMI // <span id="radar">00:00:00</span></p>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>
