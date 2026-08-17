@@ -36,8 +36,3 @@ This build is engineered with zero-dependency Vanilla JS for maximum speed and a
 
 ---
 
-## 🚀 INSTALLATION & DEPLOYMENT
-
-1. **Establish the Base:**
-   ```bash
-   git clone [https://github.com/your-username/aspectius-regime.git](https://github.com/your-username/aspectius-regime.git)
